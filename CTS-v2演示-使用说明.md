@@ -43,9 +43,12 @@ $ cts --init
 
 控制台.日志(学生晓明.姓名);
 ```
+内置输入法集成自动补全, 比如:
+#### 空格显示待选关键词
+![screen shot 2019-01-10 at 4 34 22 pm](https://user-images.githubusercontent.com/392497/51005928-ba7fee00-14f5-11e9-9a47-c687647ef5eb.png)
+
 @htwx 几个问题请教:
 - "升级后老版的就不好用" -- 指的是现在的输入法插件不能用在最新版vscode吗?
-- 内置输入法相比外置输入法有何优势?
 - 私有变量用_作后缀是cts的推荐命名风格吗? 有何特别原因吗?
 ![4444](https://user-images.githubusercontent.com/392497/51005029-0cbf1000-14f2-11e9-8728-ef35b20e62f6.gif)
 
