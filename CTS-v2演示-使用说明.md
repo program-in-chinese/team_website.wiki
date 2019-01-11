@@ -46,6 +46,9 @@ $ cts --init
 内置输入法集成自动补全, 比如:
 #### 空格显示待选关键词
 ![screen shot 2019-01-10 at 4 34 22 pm](https://user-images.githubusercontent.com/392497/51005928-ba7fee00-14f5-11e9-9a47-c687647ef5eb.png)
+#### 输入时将内置关键词优先
+![screen shot 2019-01-10 at 4 46 37 pm](https://user-images.githubusercontent.com/392497/51006321-7261cb00-14f7-11e9-9f9f-b12080fa522a.png)
+
 
 @htwx 几个问题请教:
 - "升级后老版的就不好用" -- 指的是现在的输入法插件不能用在最新版vscode吗?
