@@ -10,10 +10,9 @@ $ npm install -g ctsscript
 @htwx 建议直接使用中文命名和说明, 比如"vscode拼音输入法"
 
 - [CtsScript support for VSCode](https://marketplace.visualstudio.com/items?itemName=Htwx.ctsscript)
-- [VsCode-PinyinInputMethod](https://marketplace.visualstudio.com/items?itemName=Htwx.vscpinyin)
-@htwx 这个输入法插件是否可以单独运行? 它只能用在编辑`.cts`文件时吗?
+- [VsCode-PinyinInputMethod](https://marketplace.visualstudio.com/items?itemName=Htwx.vscpinyin), 仅对编辑`.cts`类型文件有效
 
-可在vscode插件视图搜索"cts:
+可在vscode插件视图搜索"cts":
 ![222](https://user-images.githubusercontent.com/392497/50936534-e97a5f00-1424-11e9-9b5a-2d22fbc43426.gif)
 
 ### 3. 初始化项目
@@ -26,11 +25,34 @@ $ cts --init
 
 创建一个"源码"目录, 可放置自己编写的cts源码文件
 
-#### 安装专用类型文件
+### 4. 简单例程
+在index.cts输入CTS源码如下:
+```typescript
+类别 学生 {
+    构造(私有 姓名_: 文字) {
+
+    }
+    获取 姓名() {
+        返回 本体.姓名_
+    }
+    设置 姓名(设置: 文字) {
+        本体.姓名_ = 设置;
+    }
+}
+变量 学生晓明 = 新建 学生("晓明")
+
+控制台.日志(学生晓明.姓名);
+```
+@htwx 几个问题请教:
+- "升级后老版的就不好用" -- 指的是现在的输入法插件不能用在最新版vscode吗?
+- 内置输入法相比外置输入法有何优势?
+- 私有变量用_作后缀是cts的推荐命名风格吗? 有何特别原因吗?
+
+#### Node编程
+
+node的类型文件对标准库有扩展. 如果要node编程需要安装专用类型文件，浏览器运行就不用安装这个类型文件了。
 ```
 $ npm install @types-zh-cn/node
 ```
-
-@htwx 此步骤是否必须? 目的是什么?
 
 ![3333](https://user-images.githubusercontent.com/392497/50937064-10d22b80-1427-11e9-8ce5-d35fbfad1f0b.gif)
