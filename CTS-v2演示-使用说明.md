@@ -43,7 +43,7 @@ $ cts --init
 
 控制台.日志(学生晓明.姓名);
 ```
-内置输入法集成自动补全, 比如:
+### 内置输入法集成自动补全, 比如:
 #### 空格显示待选关键词
 ![screen shot 2019-01-10 at 4 34 22 pm](https://user-images.githubusercontent.com/392497/51005928-ba7fee00-14f5-11e9-9a47-c687647ef5eb.png)
 #### 输入时将内置关键词优先
