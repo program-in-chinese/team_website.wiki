@@ -9,8 +9,8 @@ $ npm install -g ctsscript
 ### 2. 安装两个vscode插件
 @htwx 建议直接使用中文命名和说明, 比如"vscode拼音输入法"
 
-- [CtsScript support for VSCode](https://marketplace.visualstudio.com/items?itemName=Htwx.ctsscript)
-- [VsCode-PinyinInputMethod](https://marketplace.visualstudio.com/items?itemName=Htwx.vscpinyin), 仅对编辑`.cts`类型文件有效
+- [CtsScript support for VSCode](https://marketplace.visualstudio.com/items?itemName=Htwx.ctsscript). 本文使用`0.10.15`版本.
+- [VsCode-PinyinInputMethod](https://marketplace.visualstudio.com/items?itemName=Htwx.vscpinyin), 仅对编辑`.cts`类型文件有效. 版本`0.0.7`
 
 可在vscode插件视图搜索"cts":
 ![222](https://user-images.githubusercontent.com/392497/50936534-e97a5f00-1424-11e9-9b5a-2d22fbc43426.gif)
