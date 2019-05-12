@@ -27,9 +27,6 @@ tsc - init
 }
 
 变量 路人 = "打酱油的";
-
-控制台.日志(路人);
-文档.体.内部HTML = 问好(路人);
 ```
 
 运行vsc命令"cts:构建"
@@ -38,12 +35,28 @@ tsc - init
 ```
 > Executing task: cts -p /Users/xuanwu/work/cts-apps/0511_测试/tsconfig.json <
 
-tsconfig.json(4,5): error TS5023: Unknown compiler option 'cts'.
-../../../node_modules/@types/node/index.d.ts(6752,88): error TS2304: Cannot find name 'Symbol'.
-问好.cts(1,7): error TS7006: Parameter '那谁' implicitly has an 'any' type.
-问好.cts(7,1): error TS2304: Cannot find name '控制台'.
-问好.cts(8,1): error TS2304: Cannot find name '文档'.
+../../../node_modules/@types/node/index.d.ts:931:26 - error TS2304: Cannot find name 'Infinity'.
+
+931         Infinity: typeof Infinity;
+                             ~~~~~~~~
+
+../../../node_modules/@types/node/index.d.ts:6809:15 - error TS2420: Class 'AssertionError' incorrectly implements interface '错误_'.
+  Type 'AssertionError' is missing the following properties from type '错误_': 名称, 消息
+
+6809         class AssertionError implements Error {
+                   ~~~~~~~~~~~~~~
+
+问好.cts:1:7 - error TS7006: Parameter '那谁' implicitly has an '任意' type.
+
+1 函数 问好(那谁) {
+        ~~
+
+
+Found 3 errors.
+
 The terminal process terminated with exit code: 2
+
+Terminal will be reused by tasks, press any key to close it.
 ```
 生成`问好.js`文件如下:
 ```
@@ -52,7 +65,14 @@ function 问好(那谁) {
     return "吃了么, " + 那谁;
 }
 var 路人 = "打酱油的";
-控制台.日志(路人);
-文档.体.内部HTML = 问好(路人);
 ```
 
+
+#### 手工安装:
+
+1. 将`ctsscript`目录拷贝到`/usr/local/lib/node_modules/`下
+2. 在`/usr/local/bin`下创建链接指向`cts`, `ctsserver`:
+```
+$ ln -s /usr/local/lib/node_modules/ctsscript/bin/cts /usr/local/bin/cts
+$ ln -s /usr/local/lib/node_modules/ctsscript/bin/ctsserver /usr/local/bin/ctsserver
+```
