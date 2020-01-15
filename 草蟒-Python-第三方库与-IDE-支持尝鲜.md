@@ -54,13 +54,13 @@ def 登录():
 
 ![Screen Shot 2020-01-14 at 12 44 20 AM](https://user-images.githubusercontent.com/392497/72328093-2516bd00-3667-11ea-9734-f5ad62446327.png)
 
-API 的命名有些讲究。“类”后缀的思路与[前文](https://zhuanlan.zhihu.com/p/93924862)的“方法一”一致。
+API 的命名有些讲究。“类”后缀的思路与[前文](https://zhuanlan.zhihu.com/p/93924862)的“方法一”一致。参数命名也完成了汉化。
 
-某些命名不拘泥于直译，而是从功能出发进行改进，比如`Toplevel`的[功能](https://www.tutorialspoint.com/python/tk_toplevel.htm):
+很值得一提的是，某些命名不拘泥于直译，而是从功能出发进行改进，比如`Toplevel`的[功能](https://www.tutorialspoint.com/python/tk_toplevel.htm):
 
 > Toplevel widgets work as windows that are directly managed by the window manager. They do not necessarily have a parent widget on top of them.
 
-既然功能就是窗口，命名为`顶级窗口类`更加一目了然。
+既然功能就是窗口，命名为`顶级窗口类`更加一目了然。类似这样将功能本质和中文特性结合的命名风格探索对于中文 API 的发展会很有助益（另参考[前文](https://zhuanlan.zhihu.com/p/30905033)末尾）。
 
 ### VS Code 支持
 
@@ -76,4 +76,9 @@ API 的命名有些讲究。“类”后缀的思路与[前文](https://zhuanlan
 
 这些第三方库之外，草蟒还实现了 Python 关键字和几个核心库的汉化，并开发了允许中文标点符号等等功能的 VSC 插件，有兴趣的[不妨一试](https://www.grasspy.cn/a/zhinan/2019/1229/771.html)。
 
-这个中文 API 对期待库的文档、测试等等早日更上。拭目以待！
+### 始于足下
+
+这个中文 API 是[周蟒](https://github.com/gasolin/zhpy/)之后个人看到的，发布在英文编程语言的第三方库平台的最大规模的中文库项目。
+对于內建中文文档、中文API命名、打包发布等等技术细节都进行了较全面验证。期待库的文档、测试等等早日跟上。
+
+拭目以待！
