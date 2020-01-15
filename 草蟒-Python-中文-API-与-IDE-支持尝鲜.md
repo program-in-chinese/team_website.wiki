@@ -1,4 +1,4 @@
-祝贺新中文 API 发布到 Python 库平台 pypi。它是一个Python3 汉化版——[草蟒](https://www.grasspy.cn/)(作者为 @buddy hello)的一部分，其中的第三方库对 Python3 英文版也适用。下面节选自[ pypi 简介](https://pypi.org/project/grasspy-modules/)：
+祝贺新中文 API 发布到 Python 库平台 pypi。它是一个Python3 汉化版——[草蟒](https://www.grasspy.cn/)（作者为 @buddy hello）的一部分，其中的第三方库对 Python3 英文版也适用。下面节选自[ pypi 简介](https://pypi.org/project/grasspy-modules/)：
 
 > 英文版 python 用户能够充分体验中文编程的 模块有<海龟 (turtle)>、<随机数 (random)>和<图快 (tkinter)>。
 
